@@ -1,0 +1,83 @@
+PriesST OS Server
+
+mkdir backend
+mkdir frontend
+
+
+cd backend
+npm init -y
+npm install express cors dotenv bullmq ioredis axios
+npm install -D nodemon typescript ts-node @types/node @types/express
+npx tsc --init
+cd ..
+
+cd frontend
+npm create vite@latest . -- --template react
+npm install
+npm install tailwindcss @tailwindcss/vite
+cd ..
+
+
+
+
+
+
+
+artists like omah lay
+songs like tems
+artists similar to fireboy dml
+music like johnny drille
+artists like qing madi
+songs like nonso amadi
+deep afro soul like chike
+healing african music like asa
+artists like simi with deeper meaning
+music like lojay but emotional
+artists like bnxn with soul
+artists like falz with message
+songs like falz but more emotional
+artists similar to falz and omah lay
+afro artists like falz and johnny drille
+songs that touched my soul
+music that heals pain
+songs that made me cry afrobeats
+deep african music vibes
+music for heartbreak afro soul
+songs that feel like my life afrobeat
+music that understands pain nigeria
+afro songs for lonely nights
+african songs that hit deep
+songs that feel too real afrobeats
+spiritual afrobeat songs
+music for meditation africa
+african soul healing songs
+songs that feel divine afro
+afro spiritual music for peace
+music that touches your spirit africa
+songs for inner healing afro
+african music for reflection
+deep spiritual songs nigeria
+music that speaks to the soul afro
+afrobeats with meaning
+artists with message in nigeria
+songs with real message afrobeat
+intelligent afro music
+lyrical afrobeats artists
+african music with depth and message
+songs that say something real nigeria
+artists like falz with substance
+message driven afro artists like falz
+afro songs about real life
+underrated afro soul artists
+underrated nigerian artists with deep songs
+underrated african musicians with message
+unknown afrobeat artists worth listening to
+underrated spiritual afro artists
+underrated emotional nigerian singers
+late night afro vibes
+midnight afro soul playlist
+night drive afrobeats emotional
+late night songs like omah lay
+deep night music africa
+music for 2am thoughts afro
+soft afro songs on repeat

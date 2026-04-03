@@ -1,0 +1,35 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #080a0f;
+  --bg-card: #0d1117;
+  --bg-card-hover: #111820;
+  --border: #1e2a35;
+  --border-accent: #00ff8844;
+  --text: #8b9ab0;
+  --text-h: #e2eaf5;
+  --green: #00ff88;
+  --cyan: #00d4ff;
+  --red: #ff4d6d;
+  --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --sans: system-ui, 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
